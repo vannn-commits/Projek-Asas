@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar Coding Step by Step</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="presentation">
+
+    <section class="slide active">
+      <h1>Belajar Coding 🚀</h1>
+      <p>Panduan belajar coding dari nol sampai bisa membuat website.</p>
+      <span>STEP BY STEP</span>
+    </section>
+
+    <section class="slide">
+      <h1>Step 1: Persiapan</h1>
+      <p>Siapkan perangkat untuk mulai belajar coding.</p>
+      <ul>
+        <li>Laptop atau komputer</li>
+        <li>Visual Studio Code</li>
+        <li>Browser Google Chrome</li>
+      </ul>
+    </section>
+
+    <section class="slide">
+      <h1>Step 2: Belajar HTML</h1>
+      <p>HTML digunakan untuk membuat struktur website.</p>
+      <pre><code>&lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+&lt;p&gt;Website pertamaku&lt;/p&gt;</code></pre>
+    </section>
+
+    <section class="slide">
+      <h1>Step 3: Belajar CSS</h1>
+      <p>CSS digunakan untuk mempercantik tampilan website.</p>
+      <pre><code>body {
+  background: #101827;
+  color: white;
+  font-family: Arial;
+}</code></pre>
+    </section>
+
+    <section class="slide">
+      <h1>Step 4: Belajar JavaScript</h1>
+      <p>JavaScript membuat website menjadi interaktif.</p>
+      <pre><code>alert("Halo Dunia!");</code></pre>
+    </section>
+
+    <section class="slide">
+      <h1>Step 5: Buat Website</h1>
+      <p>Gabungkan HTML, CSS, dan JavaScript untuk membuat website pertamamu.</p>
+    </section>
+
+    <section class="slide">
+      <h1>Step 6: Praktik Coding</h1>
+      <p>Latihan membuat halaman profil, website sekolah, dan portofolio.</p>
+    </section>
+
+    <section class="slide">
+      <h1>Kesimpulan 🎉</h1>
+      <p>Belajar coding membutuhkan latihan, kreativitas, dan konsistensi.</p>
+      <h2>Terus Belajar dan Jangan Menyerah!</h2>
+    </section>
+
+    <nav>
+      <button onclick="prevSlide()">← Sebelumnya</button>
+      <span id="counter">1 / 8</span>
+      <button onclick="nextSlide()">Selanjutnya →</button>
+    </nav>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
